@@ -1,0 +1,7 @@
+@PACKAGE_INIT@
+include(CMakeFindDependencyMacro)
+if(NOT TARGET micula::micula)
+    find_dependency(micula CONFIG)
+endif()
+include("${CMAKE_CURRENT_LIST_DIR}/micula-MathView-targets.cmake")
+check_required_components(micula-MathView)

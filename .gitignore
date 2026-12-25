@@ -1,0 +1,10 @@
+/build/
+/build-*/
+/out/
+/bin/
+/obj/
+.vs/
+CMakeUserPresets.json
+*.user
+*.suo
+*.vcxproj.user
